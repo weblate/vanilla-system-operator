@@ -1,10 +1,11 @@
+# Andi Chandler <andibing@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Vanilla System Operator\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-18 12:00+0000\n"
-"PO-Revision-Date: 2026-08-24 05:43+0000\n"
-"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Andi Chandler <andibing@users.noreply.hosted.weblate.org>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "vanilla-os/vanilla-system-operator/en_GB/>\n"
 "Language: en_GB\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "vso.description"
 msgstr ""
@@ -257,47 +258,36 @@ msgstr "Checking for updates..."
 msgid "vso.cmd.sysUpgrade.check.json"
 msgstr "output the result in JSON format"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.upgrade"
 msgstr "vso.cmd.sysUpgrade.upgrade"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.error.updating"
 msgstr "vso.cmd.sysUpgrade.error.updating"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.error.onHasUpdate"
 msgstr "vso.cmd.sysUpgrade.error.onHasUpdate"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.schedule.daily"
 msgstr "vso.cmd.sysUpgrade.schedule.daily"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.schedule.weekly"
 msgstr "vso.cmd.sysUpgrade.schedule.weekly"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.schedule.monthly"
 msgstr "vso.cmd.sysUpgrade.schedule.monthly"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.updating"
 msgstr "vso.cmd.sysUpgrade.info.updating"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.willUpdateLater"
 msgstr "vso.cmd.sysUpgrade.info.willUpdateLater"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.willNeverUpdate"
 msgstr "vso.cmd.sysUpgrade.info.willNeverUpdate"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.noUpdates"
 msgstr "vso.cmd.sysUpgrade.info.noUpdates"
 
-#, fuzzy
 msgid "vso.cmd.sysUpgrade.now"
 msgstr "vso.cmd.sysUpgrade.now"
 
@@ -343,20 +333,14 @@ msgstr "No tasks found."
 msgid "vso.cmd.tasks.list.info.foundTasks"
 msgstr "Found %d tasks."
 
-#, fuzzy
-#| msgid "vso.cmd.tasks.new.options.name"
 msgid "vso.cmd.tasks.labels.name"
-msgstr "specify the task's name"
+msgstr "vso.cmd.tasks.labels.name"
 
-#, fuzzy
-#| msgid "vso.cmd.tasks.new.options.at"
 msgid "vso.cmd.tasks.labels.relations"
-msgstr "schedule the task to execute at a specific time (hh:mm)"
+msgstr "vso.cmd.tasks.labels.relations"
 
-#, fuzzy
-#| msgid "vso.cmd.tasks.list"
 msgid "vso.cmd.tasks.labels.dependencies"
-msgstr "List all tasks"
+msgstr "vso.cmd.tasks.labels.dependencies"
 
 #, fuzzy
 #| msgid "vso.cmd.tasks.new.options.description"
